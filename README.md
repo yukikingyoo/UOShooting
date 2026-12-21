@@ -5,8 +5,9 @@
 ←→orAD　左右移動<br>
 ↑orW　発射<br>
 サカナトワカイセヨを打ち落として洗脳から抗うこともできます。<br>
+BキーかセレクトボタンでCRT風画面にできます。
 とくにクリアとかないため飽きたら閉じてください。<br>
 ←→ or AD　Move left and right
 ↑ or W　Shoot
-You can also shoot down Sakana to resist brainwashing.
+You can also shoot down Sakana to resist brainwashing.You can switch to a CRT-style screen with the B key or the Select button.
 There's no real goal or clear, so just close it when you get bored.
