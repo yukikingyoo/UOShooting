@@ -2,11 +2,13 @@
 
 サカナーに洗脳されるアニメです。PLAY→　https://yukikingyoo.github.io/UOShooting/
 <br>
+スペースキーでスタート<br>
 ←→orAD　左右移動<br>
 ↑orW　発射<br>
 サカナトワカイセヨを打ち落として洗脳から抗うこともできます。<br>
 BキーかセレクトボタンでCRT風画面にできます。
 とくにクリアとかないため飽きたら閉じてください。<br>
+Press the space key to start<br>
 ←→ or AD　Move left and right
 ↑ or W　Shoot
 You can also shoot down Sakana to resist brainwashing.You can switch to a CRT-style screen with the B key or the Select button.
